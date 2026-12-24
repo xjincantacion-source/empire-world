@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <title>EMPIRE WORLD — Build Your Empire</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">E</span><span>EMPIRE<span class="brand-light">WORLD</span></span></a>
+      <div class="profile">
+        <div class="avatar">CEO</div>
+        <div><strong>New Entrepreneur</strong><small>Level 1 Founder</small></div>
+      </div>
+      <nav class="nav">
+        <p class="nav-label">MAIN MENU</p>
+        <a class="nav-item active" href="#overview">▦ <span>Overview</span></a>
+        <a class="nav-item" href="#world">◎ <span>World Map</span><b>NEW</b></a>
+        <a class="nav-item" href="#business">▤ <span>My Businesses</span></a>
+        <a class="nav-item" href="#market">↗ <span>Markets</span></a>
+        <a class="nav-item" href="#property">⌂ <span>Real Estate</span></a>
+        <a class="nav-item" href="#banking">▣ <span>Banking</span></a>
+        <p class="nav-label second">MANAGEMENT</p>
+        <a class="nav-item" href="#industry">⚙ <span>Industries</span></a>
+        <a class="nav-item" href="#government">♜ <span>Government</span><em>SOON</em></a>
+        <a class="nav-item" href="#statistics">▥ <span>Statistics</span></a>
+      </nav>
+      <div class="sidebar-bottom"><span class="online-dot"></span> Simulation online <small>v0.1 prototype</small></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+        <div class="breadcrumb">EMPIRE WORLD <span>/</span> COMMAND CENTER</div>
+        <div class="top-actions"><span class="date-pill">● LIVE SIMULATION</span><button class="icon-btn" title="Notifications">♧</button><div class="mini-avatar">N</div></div>
+      </header>
+
+      <section class="welcome" id="overview">
+        <div>
+          <p class="eyebrow">THURSDAY, DECEMBER 24, 2026</p>
+          <h1>Build something <span>extraordinary.</span></h1>
+          <p class="subtext">Your journey from a small startup to a global business empire begins here.</p>
+        </div>
+        <button class="primary-btn" id="startBtn">＋ Start a business</button>
+      </section>
+
+      <section class="stats-grid">
+        <article class="stat-card">
+          <div class="stat-top"><span>NET WORTH</span><span class="stat-icon gold">◆</span></div>
+          <strong id="netWorth">$100,000</strong><small class="muted">Your total estimated assets</small>
+          <div class="stat-foot"><span class="neutral">● Starting capital</span></div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-top"><span>CASH BALANCE</span><span class="stat-icon green">$</span></div>
+          <strong id="cashBalance">$100,000</strong><small class="muted">Available funds</small>
+          <div class="stat-foot"><span class="positive">Ready to invest</span></div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-top"><span>COMPANIES</span><span class="stat-icon blue">▤</span></div>
+          <strong id="companyCount">0</strong><small class="muted">Businesses under your control</small>
+          <div class="stat-foot"><span class="neutral">Your portfolio</span></div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-top"><span>GLOBAL RANK</span><span class="stat-icon purple">♛</span></div>
+          <strong>Unranked</strong><small class="muted">Build your reputation</small>
+          <div class="stat-foot"><span class="neutral">New player</span></div>
+        </article>
+      </section>
+
+      <section class="content-grid">
+        <article class="panel world-panel" id="world">
+          <div class="panel-heading"><div><p class="eyebrow">YOUR PLAYING FIELD</p><h2>World economy</h2></div><button class="text-btn" id="exploreBtn">Explore world ↗</button></div>
+          <div class="map-card">
+            <div class="map-glow"></div>
+            <div class="map-copy"><span class="map-tag">GLOBAL MARKET</span><h3>One world.<br>Unlimited opportunities.</h3><p>Explore countries, discover markets and expand your influence.</p><button class="map-btn" id="mapBtn">Open world map</button></div>
+            <div class="map-art" aria-hidden="true"><div class="globe">🌐</div><span class="pin pin-one"></span><span class="pin pin-two"></span><span class="pin pin-three"></span><span class="map-line"></span></div>
+            <div class="map-footer"><span>🌍 195 countries planned</span><span>Economic data: simulated</span></div>
+          </div>
+        </article>
+
+        <article class="panel activity-panel">
+          <div class="panel-heading"><div><p class="eyebrow">YOUR EMPIRE</p><h2>Recent activity</h2></div><span class="live-label">● LIVE</span></div>
+          <div class="empty-state"><div class="empty-icon">⌁</div><strong>Your story starts now</strong><p>Business deals, investments and major milestones will appear here.</p></div>
+        </article>
+      </section>
+
+      <section class="panel opportunities" id="business">
+        <div class="panel-heading"><div><p class="eyebrow">FIRST STEPS</p><h2>Choose your starting industry</h2></div><span class="muted">Choose wisely — every empire starts somewhere.</span></div>
+        <div class="industry-grid">
+          <button class="industry-card" data-industry="Retail Store" data-cost="25000"><span class="industry-icon">▣</span><span><strong>Retail store</strong><small>Buy and sell everyday products</small></span><b>$25,000</b></button>
+          <button class="industry-card" data-industry="Small Farm" data-cost="30000"><span class="industry-icon">♧</span><span><strong>Agriculture</strong><small>Grow and supply raw materials</small></span><b>$30,000</b></button>
+          <button class="industry-card" data-industry="Transport Company" data-cost="45000"><span class="industry-icon">▰</span><span><strong>Transport</strong><small>Move people and cargo</small></span><b>$45,000</b></button>
+          <button class="industry-card" data-industry="Tech Startup" data-cost="60000"><span class="industry-icon">⌘</span><span><strong>Technology</strong><small>Build products and services</small></span><b>$60,000</b></button>
+        </div>
+      </section>
+
+      <footer><span>EMPIRE WORLD <b>© 2026</b></span><span>Prototype build 0.1 · Your empire, your decisions.</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
